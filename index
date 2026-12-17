@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小宇宙牙醫 2027 釜山員工旅遊｜自由行隨身導覽手冊</title>
+  <style>
+    :root {
+      /* Morandi Purple Theme Palette */
+      --bg: #f6f4f8;
+      --card: #ffffff;
+      --text: #2d2636;
+      --muted: #6e657a;
+      --border: #e5dfec;
+      --primary: #7e6b8f;        /* 莫蘭迪主紫 */
+      --primary-dark: #5e4d6e;   /* 深霧薰衣草紫 */
+      --primary-light: #efeaf4;  /* 柔霧淡紫底 */
+      --accent-rose: #b08998;    /* 莫蘭迪乾燥玫瑰紫 */
+      --purple: #6f5985;
+      --purple-light: #ede7f4;
+      --blue: #5d738a;           /* 莫蘭迪霧霾藍（Group B 區分用） */
+      --blue-light: #e6ecf2;
+      --amber: #b38354;          /* 莫蘭迪暖駝金（提醒框用） */
+      --amber-light: #f8f1e7;
+      --green: #5b8274;          /* 莫蘭迪鼠尾草綠（導航／標籤用） */
+      --green-light: #e6f0ec;
+      --red: #b55d67;            /* 莫蘭迪豆沙紅（必帶／聚餐標籤用） */
+      --red-light: #f7e8ea;
+      --shadow: 0 4px 16px rgba(62, 48, 77, 0.06);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: 64px;
+    }
+
+    /* Header - Morandi Purple Gradient */
+    header {
+      background: linear-gradient(135deg, #5e4d6e 0%, #7e6b8f 55%, #9c89ad 100%);
+      color: #fff;
+      padding: 26px 16px 22px;
+      text-align: center;
+      box-shadow: 0 4px 18px rgba(94, 77, 110, 0.25);
+    }
+
+    header .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 4px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 13px;
+      opacity: 0.92;
+    }
+
+    /* Sticky Top Tabs */
+    .nav-tabs {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      overflow-x: auto;
+      padding: 9px 10px;
+      gap: 7px;
+      scrollbar-width: none;
+    }
+
+    .nav-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 0 0 auto;
+      border: 1px solid transparent;
+      background: #f1edf5;
+      color: #5b5166;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 10px rgba(126, 107, 143, 0.35);
+    }
+
+    /* Container */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 16px 14px;
+    }
+
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+      animation: fadeIn 0.22s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Alert Banner */
+    .alert-box {
+      background: var(--amber-light);
+      border-left: 4px solid var(--amber);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      font-size: 13.5px;
+      color: #63462a;
+    }
+
+    .alert-box strong {
+      color: #4f361e;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--primary-dark);
+    }
+
+    .card h3 {
+      margin: 12px 0 6px;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .card ul {
+      margin: 6px 0;
+      padding-left: 20px;
+      font-size: 14px;
+    }
+
+    .card li {
+      margin-bottom: 7px;
+    }
+
+    /* Flight & Hotel Info Grid */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .info-box {
+      background: #faf8fc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+
+    .info-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 3px;
+      letter-spacing: 0.3px;
+    }
+
+    .info-value {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .info-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Timeline Day Cards */
+    .day-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .day-card.highlight {
+      border-left-color: var(--red);
+      background: #fffdfd;
+    }
+
+    .day-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .day-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin: 0;
+    }
+
+    .day-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+    }
+
+    .day-badge.dinner {
+      background: var(--red-light);
+      color: var(--red);
+    }
+
+    .day-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .day-list li {
+      margin-bottom: 5px;
+    }
+
+    .tag-fixed {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 5px;
+      margin-left: 4px;
+    }
+
+    .route-badge {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    /* Exchange Box */
+    .exchange-item {
+      background: #faf8fc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 12px;
+      margin-top: 10px;
+    }
+
+    .exchange-title {
+      font-weight: 800;
+      font-size: 14.5px;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .exchange-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    /* Checklist Styles */
+    .progress-bar-wrap {
+      background: #e9e4ef;
+      border-radius: 999px;
+      height: 10px;
+      overflow: hidden;
+      margin: 10px 0 6px;
+    }
+
+    .progress-bar-fill {
+      background: linear-gradient(90deg, #9c89ad, #6f5985);
+      height: 100%;
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .checklist-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .reset-btn {
+      background: #f1edf5;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 9px 6px;
+      border-bottom: 1px dashed var(--border);
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .check-item:last-child {
+      border-bottom: none;
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .check-item.checked span {
+      text-decoration: line-through;
+      color: #a39aab;
+    }
+
+    .tag-must {
+      display: inline-block;
+      background: var(--red-light);
+      color: var(--red);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 5px;
+      margin-left: 4px;
+    }
+
+    /* SVG Illustration Box */
+    .diagram-box {
+      background: #faf8fc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin: 12px 0;
+      text-align: center;
+    }
+
+    .diagram-box svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .diagram-caption {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--primary-dark);
+      color: #fff;
+      border-color: var(--primary-dark);
+    }
+
+    /* Attraction Cards */
+    .spot-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .spot-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .spot-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .group-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .group-a {
+      background: var(--purple-light);
+      color: var(--purple);
+    }
+
+    .group-b {
+      background: var(--blue-light);
+      color: var(--blue);
+    }
+
+    .spot-meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .spot-meta div {
+      margin-bottom: 3px;
+    }
+
+    .korean-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--primary-light);
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+
+    .korean-text {
+      font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .copy-btn {
+      background: #fff;
+      border: 1px solid #d5cce0;
+      color: var(--primary-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .copy-btn:active {
+      background: #e5dfec;
+    }
+
+    .action-links {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-link {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 10px;
+      border-radius: 8px;
+      display: inline-block;
+    }
+
+    .btn-naver {
+      background: var(--green);
+      color: #fff;
+    }
+
+    .btn-official {
+      background: #f3eff7;
+      color: var(--primary-dark);
+      border: 1px solid #dcd3e6;
+    }
+
+    /* App Cards */
+    .app-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .app-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      gap: 8px;
+    }
+
+    .app-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .app-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--purple-light);
+      color: var(--purple);
+    }
+
+    .app-tag.opt {
+      background: #f1edf5;
+      color: var(--muted);
+    }
+
+    .app-desc {
+      font-size: 13.5px;
+      color: var(--text);
+      margin: 0 0 8px;
+    }
+
+    .app-tip {
+      font-size: 12.5px;
+      color: var(--muted);
+      background: #faf8fc;
+      padding: 7px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    code {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 12.5px;
+    }
+
+    /* Toast */
+    #toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(62, 48, 77, 0.94);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      z-index: 999;
+      white-space: nowrap;
+    }
+
+    #toast.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">2027/05/14 (五) ～ 05/18 (二)｜5天4夜全自由行</div>
+    <h1>🇰🇷 小宇宙牙醫 2027 釜山員工旅遊</h1>
+    <p>除航班及 05/17 晚餐外，其餘全天皆為自由活動・自由彈性參考</p>
+  </header>
+
+  <nav class="nav-tabs" id="navTabs">
+    <button class="tab-btn active" data-target="sec-overview">✈️ 行程與航班總覽</button>
+    <button class="tab-btn" data-target="sec-faq">💡 行前須知 FAQ</button>
+    <button class="tab-btn" data-target="sec-pack">🧳 行前打包清單</button>
+    <button class="tab-btn" data-target="sec-apps">📱 必裝 App</button>
+    <button class="tab-btn" data-target="sec-pass">🎟️ 釜山通行證景點</button>
+    <button class="tab-btn" data-target="sec-routes">🗺️ 一日遊推薦行程</button>
+  </nav>
+
+  <div class="container">
+
+    <!-- ==================== 1. 行程與航班總覽（第一頁） ==================== -->
+    <section id="sec-overview" class="section active">
+      <div class="alert-box">
+        <strong>✨ 貼心提醒：</strong>全自由行不排團體行程｜住宿不含早餐｜除 <strong>05/17 晚餐為診所聚餐</strong>外，其餘餐食與市內交通皆為自理｜來回含 <strong>20kg 托運＋10kg 手提</strong>、附 <strong>5 日 SIM 卡</strong>｜預祝大家玩得開心！
+      </div>
+
+      <div class="card">
+        <h2>🛫 航班與住宿核心資訊</h2>
+        <div class="info-grid">
+          <div class="info-box">
+            <div class="info-label">德威航空｜去程（05/14 五）[固定班次]</div>
+            <div class="info-value">TW676　17:55 高雄 → 21:40 釜山</div>
+            <div class="info-sub">15:30 高雄機場集合 → 17:55 起飛 → 21:40 抵達釜山金海機場</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">德威航空｜回程（05/18 二）[固定班次]</div>
+            <div class="info-value">TW675　15:00 釜山 → 16:55 高雄</div>
+            <div class="info-sub">12:00 飯店大廳集合，專車接送前往釜山機場 → 15:00 起飛 → 16:55 抵達高雄小港機場</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">住宿飯店（海雲台海景公寓式套房）</div>
+            <div class="info-value">Le Collective Haeundae Paragraf</div>
+            <div class="info-sub" style="margin-bottom:8px;">含客廳／廚房／2 間衛浴</div>
+            <div class="korean-row" style="margin-bottom:8px;">
+              <span class="korean-text">르컬렉티브 해운대 파라그라프</span>
+              <button class="copy-btn" onclick="copyText('르컬렉티브 해운대 파라그라프')">複製韓文</button>
+            </div>
+            <div class="action-links">
+              <a class="btn-link btn-naver" href="https://map.naver.com/v5/search/%EB%A5%B4%EC%BB%AC%EB%A0%89%ED%8B%B0%EB%B8%8C%20%ED%95%B4%EC%9A%B4%EB%8C%80%20%ED%8C%8C%EB%9D%BC%EA%B7%B8%EB%9D%BC%ED%94%84" target="_blank" rel="noopener">開啟飯店 NAVER Map</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <h3 class="day-title">✈️ Day 1｜05/14（五）抵達釜山・入住海雲台</h3>
+          <span class="day-badge">固定接送</span>
+        </div>
+        <ul class="day-list">
+          <li><strong>15:30</strong> 高雄機場集合 → <strong>17:55</strong> 起飛（TW676）<span class="tag-fixed">固定班次</span></li>
+          <li><strong>21:40</strong> 抵達釜山金海機場 → 專車接送至海雲台飯店 <span class="tag-fixed">固定接送</span></li>
+          <li>入住 <strong>Le Collective Haeundae Paragraf</strong>，房內小聚 &amp; 宵夜時間</li>
+        </ul>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <h3 class="day-title">🏖️ Day 2｜05/15（六）全天自由行（推薦參考行程）</h3>
+          <span class="day-badge">全天自由活動</span>
+        </div>
+        <ul class="day-list">
+          <li><strong>【全天自由活動，同仁可自由安排行程】</strong></li>
+          <li><strong>推薦參考</strong>：海雲台海灘散步、臨海咖啡廳、海雲台市場小吃</li>
+          <li><strong>推薦參考</strong>：膠囊列車／海岸列車、青沙浦紅白燈塔、尾浦鐵道</li>
+        </ul>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <h3 class="day-title">🚡 Day 3｜05/16（日）全天自由行（推薦參考行程）</h3>
+          <span class="day-badge">全天自由活動</span>
+        </div>
+        <ul class="day-list">
+          <li><strong>【全天自由活動，同仁可自由安排行程】</strong></li>
+          <li><strong>推薦參考</strong>：西面商圈購物、南浦洞／札嘎其海鮮、甘川洞文化村</li>
+          <li><strong>推薦參考</strong>：白淺灘文化村、廣安里海水浴場看夜景／無人機秀</li>
+        </ul>
+      </div>
+
+      <div class="day-card highlight">
+        <div class="day-header">
+          <h3 class="day-title">🥩 Day 4｜05/17（一）全天自由行・19:00 全員聚餐</h3>
+          <span class="day-badge dinner">固定行程聚餐</span>
+        </div>
+        <ul class="day-list">
+          <li>白天自由活動（<strong>推薦參考</strong>：新世界百貨、樂天世界、海東龍宮寺）</li>
+          <li>★ <strong>19:00 全員晚宴【海雲臺 一品韓牛】高級韓牛燒烤包廂</strong> <span class="tag-fixed">固定行程</span></li>
+          <li>餐後自由活動，返回公寓式客廳輕鬆暢聊</li>
+        </ul>
+        <div class="korean-row" style="margin:10px 0 8px;">
+          <span class="korean-text">해운대 일품한우</span>
+          <button class="copy-btn" onclick="copyText('해운대 일품한우')">複製韓文</button>
+        </div>
+        <div class="action-links">
+          <a class="btn-link btn-naver" href="https://map.naver.com/v5/search/%ED%95%B4%EC%9A%B4%EB%8C%80%20%EC%9D%BC%ED%92%88%ED%95%9C%EC%9A%B0" target="_blank" rel="noopener">開啟餐廳 NAVER Map</a>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <h3 class="day-title">🧳 Day 5｜05/18（二）自由活動・採買返台</h3>
+          <span class="day-badge">固定接送</span>
+        </div>
+        <ul class="day-list">
+          <li>上午自由時間：悠閒整理行李、退房，海雲台早午餐／最後採買</li>
+          <li><strong>12:00</strong> 飯店大廳集合 → 專車接送前往釜山機場 <span class="tag-fixed">固定接送</span></li>
+          <li><strong>15:00</strong> 起飛（TW675）<span class="tag-fixed">固定班次</span> → <strong>16:55</strong> 抵達高雄小港機場</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== 2. 行前須知 FAQ ==================== -->
+    <section id="sec-faq" class="section">
+      <div class="alert-box">
+        <strong>🪥 行前必看重點：</strong>韓國飯店與公寓式酒店不免費提供牙刷、牙膏、刮鬍刀與洗面乳（請自備）；插座為<strong>內凹圓形</strong>，非圓柱外殼的萬國頭容易卡住插不進去！
+      </div>
+
+      <div class="card">
+        <h2>🔌 1. 電壓 220V 與「凹陷圓形插座」重要提醒</h2>
+        <ul>
+          <li><strong>電壓與頻率</strong>：韓國為 <strong>220V / 60Hz</strong>（台灣為 110V）。手機、相機、行動電源充電器只要標示 <code>INPUT: 100-240V</code> 即無需變壓器；<strong>僅支援 110V 的吹風機或離子夾嚴禁帶去插電</strong>，會直接燒毀。</li>
+          <li><strong>非圓形萬國頭無法使用</strong>：韓國牆面插座多為<strong>內凹圓形設計（Type C / Type F，兩孔圓柱）</strong>，許多方形或體積較大的「多合一萬國轉接頭」外殼會被凹槽邊緣卡住、根本插不進去！請務必準備<strong>圓柱外型的韓國專用轉接頭</strong>。</li>
+        </ul>
+
+        <!-- SVG 1: 韓國凹陷圓孔插座對比圖 -->
+        <div class="diagram-box">
+          <svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg">
+            <rect width="560" height="190" rx="12" fill="#ffffff"/>
+            <text x="140" y="26" font-size="14" font-weight="bold" fill="#2d2636" text-anchor="middle">韓國 220V 內凹圓形插座</text>
+            <circle cx="140" cy="96" r="52" fill="#efeaf4" stroke="#7e6b8f" stroke
