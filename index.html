@@ -12,19 +12,19 @@
       --text: #2d2636;
       --muted: #6e657a;
       --border: #e5dfec;
-      --primary: #7e6b8f;        /* 莫蘭迪主紫 */
-      --primary-dark: #5e4d6e;   /* 深霧薰衣草紫 */
-      --primary-light: #efeaf4;  /* 柔霧淡紫底 */
-      --accent-rose: #b08998;    /* 莫蘭迪乾燥玫瑰紫 */
+      --primary: #7e6b8f;
+      --primary-dark: #5e4d6e;
+      --primary-light: #efeaf4;
+      --accent-rose: #b08998;
       --purple: #6f5985;
       --purple-light: #ede7f4;
-      --blue: #5d738a;           /* 莫蘭迪霧霾藍（Group B 區分用） */
+      --blue: #5d738a;
       --blue-light: #e6ecf2;
-      --amber: #b38354;          /* 莫蘭迪暖駝金（提醒框用） */
+      --amber: #b38354;
       --amber-light: #f8f1e7;
-      --green: #5b8274;          /* 莫蘭迪鼠尾草綠（導航／標籤用） */
+      --green: #5b8274;
       --green-light: #e6f0ec;
-      --red: #b55d67;            /* 莫蘭迪豆沙紅（必帶／聚餐標籤用） */
+      --red: #b55d67;
       --red-light: #f7e8ea;
       --shadow: 0 4px 16px rgba(62, 48, 77, 0.06);
       --radius: 14px;
@@ -44,7 +44,6 @@
       padding-bottom: 64px;
     }
 
-    /* Header - Morandi Purple Gradient */
     header {
       background: linear-gradient(135deg, #5e4d6e 0%, #7e6b8f 55%, #9c89ad 100%);
       color: #fff;
@@ -78,7 +77,6 @@
       opacity: 0.92;
     }
 
-    /* Sticky Top Tabs */
     .nav-tabs {
       position: sticky;
       top: 0;
@@ -117,7 +115,6 @@
       box-shadow: 0 2px 10px rgba(126, 107, 143, 0.35);
     }
 
-    /* Container */
     .container {
       max-width: 820px;
       margin: 0 auto;
@@ -138,7 +135,6 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Alert Banner */
     .alert-box {
       background: var(--amber-light);
       border-left: 4px solid var(--amber);
@@ -153,7 +149,6 @@
       color: #4f361e;
     }
 
-    /* Cards */
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -188,7 +183,6 @@
       margin-bottom: 7px;
     }
 
-    /* Flight & Hotel Info Grid */
     .info-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -223,7 +217,6 @@
       margin-top: 2px;
     }
 
-    /* Timeline Day Cards */
     .day-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -302,7 +295,6 @@
       margin-bottom: 8px;
     }
 
-    /* Exchange Box */
     .exchange-item {
       background: #faf8fc;
       border: 1px solid var(--border);
@@ -324,7 +316,6 @@
       margin-bottom: 8px;
     }
 
-    /* Checklist Styles */
     .progress-bar-wrap {
       background: #e9e4ef;
       border-radius: 999px;
@@ -398,7 +389,6 @@
       margin-left: 4px;
     }
 
-    /* SVG Illustration Box */
     .diagram-box {
       background: #faf8fc;
       border: 1px solid var(--border);
@@ -422,7 +412,6 @@
       font-weight: 600;
     }
 
-    /* Filter Pills */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
@@ -447,7 +436,6 @@
       border-color: var(--primary-dark);
     }
 
-    /* Attraction Cards */
     .spot-card {
       background: #fff;
       border: 1px solid var(--border);
@@ -562,7 +550,6 @@
       border: 1px solid #dcd3e6;
     }
 
-    /* App Cards */
     .app-card {
       background: #fff;
       border: 1px solid var(--border);
@@ -623,7 +610,6 @@
       font-size: 12.5px;
     }
 
-    /* Toast */
     #toast {
       position: fixed;
       bottom: 20px;
@@ -656,12 +642,12 @@
   </header>
 
   <nav class="nav-tabs" id="navTabs">
-    <button class="tab-btn active" data-target="sec-overview">✈️ 行程與航班總覽</button>
-    <button class="tab-btn" data-target="sec-faq">💡 行前須知 FAQ</button>
-    <button class="tab-btn" data-target="sec-pack">🧳 行前打包清單</button>
-    <button class="tab-btn" data-target="sec-apps">📱 必裝 App</button>
-    <button class="tab-btn" data-target="sec-pass">🎟️ 釜山通行證景點</button>
-    <button class="tab-btn" data-target="sec-routes">🗺️ 一日遊推薦行程</button>
+    <button type="button" class="tab-btn active" data-target="sec-overview">✈️ 行程與航班總覽</button>
+    <button type="button" class="tab-btn" data-target="sec-faq">💡 行前須知 FAQ</button>
+    <button type="button" class="tab-btn" data-target="sec-pack">🧳 行前打包清單</button>
+    <button type="button" class="tab-btn" data-target="sec-apps">📱 必裝 App</button>
+    <button type="button" class="tab-btn" data-target="sec-pass">🎟️ 釜山通行證景點</button>
+    <button type="button" class="tab-btn" data-target="sec-routes">🗺️ 一日遊推薦行程</button>
   </nav>
 
   <div class="container">
@@ -677,21 +663,21 @@
         <div class="info-grid">
           <div class="info-box">
             <div class="info-label">德威航空｜去程（05/14 五）[固定班次]</div>
-            <div class="info-value">TW676　17:55 高雄 → 21:40 釜山</div>
+            <div class="info-value">TW676 17:55 高雄 → 21:40 釜山</div>
             <div class="info-sub">15:30 高雄機場集合 → 17:55 起飛 → 21:40 抵達釜山金海機場</div>
           </div>
           <div class="info-box">
             <div class="info-label">德威航空｜回程（05/18 二）[固定班次]</div>
-            <div class="info-value">TW675　15:00 釜山 → 16:55 高雄</div>
+            <div class="info-value">TW675 15:00 釜山 → 16:55 高雄</div>
             <div class="info-sub">12:00 飯店大廳集合，專車接送前往釜山機場 → 15:00 起飛 → 16:55 抵達高雄小港機場</div>
           </div>
           <div class="info-box">
             <div class="info-label">住宿飯店（海雲台海景公寓式套房）</div>
             <div class="info-value">Le Collective Haeundae Paragraf</div>
-            <div class="info-sub" style="margin-bottom:8px;">含客廳／廚房／2 間衛浴</div>
+            <div class="info-sub" style="margin-bottom:8px;">含客廳／廚房／2 間衛浴｜釜山廣域市 海雲台區 佑洞 645-6</div>
             <div class="korean-row" style="margin-bottom:8px;">
               <span class="korean-text">르컬렉티브 해운대 파라그라프</span>
-              <button class="copy-btn" onclick="copyText('르컬렉티브 해운대 파라그라프')">複製韓文</button>
+              <button type="button" class="copy-btn" data-copy="르컬렉티브 해운대 파라그라프">複製韓文</button>
             </div>
             <div class="action-links">
               <a class="btn-link btn-naver" href="https://naver.me/G3vgXTTB" target="_blank" rel="noopener">開啟飯店 NAVER Map</a>
@@ -748,7 +734,7 @@
         </ul>
         <div class="korean-row" style="margin:10px 0 8px;">
           <span class="korean-text">해운대 일품한우</span>
-          <button class="copy-btn" onclick="copyText('해운대 일품한우')">複製韓文</button>
+          <button type="button" class="copy-btn" data-copy="해운대 일품한우">複製韓文</button>
         </div>
         <div class="action-links">
           <a class="btn-link btn-naver" href="https://map.naver.com/v5/search/%ED%95%B4%EC%9A%B4%EB%8C%80%20%EC%9D%BC%ED%92%88%ED%95%9C%EC%9A%B0" target="_blank" rel="noopener">開啟餐廳 NAVER Map</a>
@@ -781,9 +767,10 @@
           <li><strong>非圓形萬國頭無法使用</strong>：韓國牆面插座多為<strong>內凹圓形設計（Type C / Type F，兩孔圓柱）</strong>，許多方形或體積較大的「多合一萬國轉接頭」外殼會被凹槽邊緣卡住、根本插不進去！請務必準備<strong>圓柱外型的韓國專用轉接頭</strong>。</li>
         </ul>
 
-        <!-- SVG 1: 韓國凹陷圓孔插座對比圖 -->
         <div class="diagram-box">
           <svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg">
             <rect width="560" height="190" rx="12" fill="#ffffff"/>
             <text x="140" y="26" font-size="14" font-weight="bold" fill="#2d2636" text-anchor="middle">韓國 220V 內凹圓形插座</text>
-            <circle cx="140" cy="96" r="52" fill="#efeaf4" stroke="#7e6b8f" stroke
+            <circle cx="140" cy="96" r="52" fill="#efeaf4" stroke="#7e6b8f" stroke-width="3"/>
+            <circle cx="140" cy="96" r="42" fill="#e5dfec" stroke="#9c89ad" stroke-width="2" stroke-dasharray="4 2"/>
+            <circle cx="122" cy="96" r="7" fill="#2d26
