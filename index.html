@@ -173,7 +173,7 @@
       color: var(--text);
     }
 
-    .card ul {
+    .card ul, .card ol {
       margin: 6px 0;
       padding-left: 20px;
       font-size: 14px;
@@ -314,6 +314,57 @@
       font-size: 13px;
       color: var(--muted);
       margin-bottom: 8px;
+    }
+
+    .copy-field-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #faf8fc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 12px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .copy-field-info {
+      flex: 1 1 200px;
+    }
+
+    .copy-field-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+
+    .copy-field-val {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .paper-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    .paper-table th, .paper-table td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .paper-table th {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-weight: 700;
     }
 
     .progress-bar-wrap {
@@ -643,6 +694,7 @@
 
   <nav class="nav-tabs" id="navTabs">
     <button type="button" class="tab-btn active" data-target="sec-overview">✈️ 行程與航班總覽</button>
+    <button type="button" class="tab-btn" data-target="sec-entry">🛂 韓國入境教學</button>
     <button type="button" class="tab-btn" data-target="sec-faq">💡 行前須知 FAQ</button>
     <button type="button" class="tab-btn" data-target="sec-pack">🧳 行前打包清單</button>
     <button type="button" class="tab-btn" data-target="sec-apps">📱 必裝 App</button>
@@ -652,7 +704,7 @@
 
   <div class="container">
 
-    <!-- ==================== 1. 行程與航班總覽（第一頁） ==================== -->
+    <!-- ==================== 1. 行程與航班總覽 ==================== -->
     <section id="sec-overview" class="section active">
       <div class="alert-box">
         <strong>✨ 貼心提醒：</strong>全自由行不排團體行程｜住宿不含早餐｜除 <strong>05/17 晚餐為診所聚餐</strong>外，其餘餐食與市內交通皆為自理｜來回含 <strong>20kg 托運＋10kg 手提</strong>、附 <strong>5 日 SIM 卡</strong>｜預祝大家玩得開心！
@@ -754,7 +806,155 @@
       </div>
     </section>
 
-    <!-- ==================== 2. 行前須知 FAQ ==================== -->
+    <!-- ==================== 2. 韓國入境教學（新增） ==================== -->
+    <section id="sec-entry" class="section">
+      <div class="alert-box">
+        <strong>🚨 重要提醒：</strong>韓國電子入境卡（<strong>e-Arrival Card</strong>）唯一官方網站為 <code>e-arrivalcard.go.kr</code>，<strong>完全免費</strong>！請勿點擊要求輸入信用卡付費的仿冒網站。<strong>抵達韓國前 3 天內</strong>才開放線上送出（過早送出會在 72 小時後失效）。
+      </div>
+
+      <div class="card">
+        <h2>📋 本次旅遊一鍵複製資訊（填寫入境卡專用）</h2>
+        <p style="font-size:13px; color:var(--muted); margin-top:0;">填寫電子入境卡或紙本入境卡時，直接點擊右側「複製」按鈕即可貼上：</p>
+
+        <div class="copy-field-row">
+          <div class="copy-field-info">
+            <div class="copy-field-label">住宿飯店英文名稱（Hotel Name）</div>
+            <div class="copy-field-val">Le Collective Haeundae Paragraf</div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="Le Collective Haeundae Paragraf">複製</button>
+        </div>
+
+        <div class="copy-field-row">
+          <div class="copy-field-info">
+            <div class="copy-field-label">住宿飯店韓文名稱（숙소명）</div>
+            <div class="copy-field-val">르컬렉티브 해운대 파라그라프</div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="르컬렉티브 해운대 파라그라프">複製</button>
+        </div>
+
+        <div class="copy-field-row">
+          <div class="copy-field-info">
+            <div class="copy-field-label">住宿韓文地址（주소）</div>
+            <div class="copy-field-val">부산광역시 해운대구 우동 645-6</div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="부산광역시 해운대구 우동 645-6">複製</button>
+        </div>
+
+        <div class="copy-field-row">
+          <div class="copy-field-info">
+            <div class="copy-field-label">住宿英文地址（Address in Korea）</div>
+            <div class="copy-field-val">645-6 U-dong, Haeundae-gu, Busan</div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="645-6 U-dong, Haeundae-gu, Busan">複製</button>
+        </div>
+
+        <div class="copy-field-row">
+          <div class="copy-field-info">
+            <div class="copy-field-label">去程航班編號（Arrival Flight No.）</div>
+            <div class="copy-field-val">TW676</div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="TW676">複製</button>
+        </div>
+
+        <div class="copy-field-row">
+          <div class="copy-field-info">
+            <div class="copy-field-label">回程航班編號（Departure Flight No.）</div>
+            <div class="copy-field-val">TW675</div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="TW675">複製</button>
+        </div>
+
+        <div class="copy-field-row">
+          <div class="copy-field-info">
+            <div class="copy-field-label">入境日期（Arrival Date）</div>
+            <div class="copy-field-val">2027-05-14</div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="2027-05-14">複製</button>
+        </div>
+
+        <div class="copy-field-row">
+          <div class="copy-field-info">
+            <div class="copy-field-label">離境日期（Departure Date）</div>
+            <div class="copy-field-val">2027-05-18</div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="2027-05-18">複製</button>
+        </div>
+
+        <div class="copy-field-row">
+          <div class="copy-field-info">
+            <div class="copy-field-label">入境目的（Purpose of Visit）</div>
+            <div class="copy-field-val">Tourism（觀光旅遊）</div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="Tourism">複製</button>
+        </div>
+
+        <p style="font-size:12.5px; color:var(--muted); margin:6px 0 0;">📞 <strong>韓國聯絡電話欄</strong>：請依訂房確認信上提供的飯店官方電話填寫；<strong>個人護照號碼、英文姓名、出生日期</strong>請務必與護照資料頁完全一致。</p>
+      </div>
+
+      <div class="card">
+        <h2>💻 1. 電子入境卡（e-Arrival Card）線上填寫教學</h2>
+        <p style="font-size:13.5px; margin-top:0;">韓國自 2026 年起全面推行電子入境卡取代紙本入境卡，建議出發前 <strong>1～2 天</strong>用手機完成填寫（無需下載 App）：</p>
+        <ol>
+          <li>點擊下方按鈕前往 <strong>e-Arrival Card 唯一官網</strong>，選擇語言後點選「個人申報（e-Arrival Card）」。</li>
+          <li>勾選同意條款並輸入 <strong>Email 信箱</strong>（需輸入兩次，用於接收確認信與 PDF/QR Code）。</li>
+          <li><strong>上傳護照資料頁照片</strong>（或手動輸入），仔細核對英文姓名拼音、護照號碼、出生日期、有效期限與國籍 <code>Taiwan</code>。</li>
+          <li>填入 <strong>抵達日期（2027-05-14）、離境日期（2027-05-18）、航班（TW676 / TW675）</strong>與入境目的 <code>Tourism</code>。</li>
+          <li>填入前方一鍵複製區的<strong>飯店名稱、地址</strong>及訂房確認信上的<strong>飯店電話</strong>。</li>
+          <li>填寫職業後送出申請，將系統寄出的 <strong>PDF 確認信或 QR Code 截圖</strong>存在手機相簿備用。</li>
+        </ol>
+        <div class="action-links" style="margin-top:12px;">
+          <a class="btn-link btn-naver" href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">前往電子入境卡官方網站 (e-arrivalcard.go.kr)</a>
+        </div>
+        <div class="action-links" style="margin-top:8px;">
+          <a class="btn-link btn-official" href="https://www.k-eta.go.kr" target="_blank" rel="noopener">K-ETA 官網（出發前確認免簽公告）</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>📝 2. 實體紙本入境卡（備用對照教學）</h2>
+        <p style="font-size:13.5px; color:var(--muted); margin-top:0;">韓國 2026 年起改以電子入境卡為主，但若遇系統維護、現場改發紙本表格時，<strong>請自備原子筆</strong>，一人填寫一張（英文大寫填寫）：</p>
+        <table class="paper-table">
+          <thead>
+            <tr>
+              <th style="width:36%;">紙本欄位</th>
+              <th>填寫說明 / 本次範例</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Family Name / Given Names</strong></td>
+              <td>英文姓氏 / 英文名字（與護照相同，全大寫）</td>
+            </tr>
+            <tr>
+              <td><strong>Sex / Nationality</strong></td>
+              <td>性別（勾選） / 國籍填 <code>TAIWAN</code></td>
+            </tr>
+            <tr>
+              <td><strong>Date of Birth / Passport No.</strong></td>
+              <td>出生年月日 / 護照號碼（與護照完全一致）</td>
+            </tr>
+            <tr>
+              <td><strong>Address in Korea</strong></td>
+              <td><code>Le Collective Haeundae Paragraf, 645-6 U-dong, Haeundae-gu, Busan</code></td>
+            </tr>
+            <tr>
+              <td><strong>Phone No. in Korea</strong></td>
+              <td>填寫訂房確認信上的飯店電話</td>
+            </tr>
+            <tr>
+              <td><strong>Purpose of Visit / Flight No.</strong></td>
+              <td>勾選 <code>TOUR</code>（觀光） / 航班填 <code>TW676</code></td>
+            </tr>
+            <tr>
+              <td><strong>Occupation / Signature</strong></td>
+              <td>職業（如 <code>DENTAL</code> / <code>OFFICE WORKER</code>） / 親筆簽名</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== 3. 行前須知 FAQ ==================== -->
     <section id="sec-faq" class="section">
       <div class="alert-box">
         <strong>☝️ 行前必看重點：</strong>韓國飯店與公寓式酒店不免費提供牙刷、牙膏、刮鬍刀與洗面乳（請自備）；插座為<strong>內凹圓形</strong>，非圓柱外殼的萬國頭容易卡住插不進去！
@@ -912,7 +1112,7 @@
       </div>
     </section>
 
-    <!-- ==================== 3. 行前打包清單 ==================== -->
+    <!-- ==================== 4. 行前打包清單 ==================== -->
     <section id="sec-pack" class="section">
       <div class="alert-box">
         <strong>🍀 重要減塑提醒：</strong>韓國飯店與公寓式酒店配合環保政策，<strong>普遍不免費提供牙刷、牙膏、刮鬍刀與洗面乳</strong>（部分僅提供大瓶裝洗髮精與沐浴乳），請夥伴務必自行攜帶個人盥洗清潔用品！
@@ -972,7 +1172,7 @@
       </div>
     </section>
 
-    <!-- ==================== 4. 必裝 App 懶人包 ==================== -->
+    <!-- ==================== 5. 必裝 App 懶人包 ==================== -->
     <section id="sec-apps" class="section">
       <div class="alert-box">
         <strong>📱 行前下載建議：</strong>出發前請先在台灣下載好 <strong>NAVER Maps、Papago、韓巢韓國地鐵</strong>（全員必裝），想訂排隊名店或多人分攤搭計程車可加裝 <strong>Uber</strong> 與 <strong>CATCHTABLE Global</strong>。
@@ -1022,8 +1222,8 @@
           <div class="app-name">4. Uber（韓國叫車神器）</div>
           <span class="app-tag">強烈推薦</span>
         </div>
-        <p class="app-desc">在韓國打開 Uber App 會自動切換為當地合作計程車服務（UT），<strong>直接輸入英文或貼上韓文地址即可定位上車、免與司機語言溝通</strong>，可直接綁定台灣信用卡扣款，不用擔心繞路或議價。</p>
-        <div class="app-tip">💡 <strong>省錢攻略：</strong>釜山計程車起跳價親民，<strong>3～4 人同行分攤車資</strong>或提戰利品、深夜／下雨時叫車，往往比搭地鐵轉公車更輕鬆划算！</div>
+        <p class="app-desc">在韓國打開 Uber App 會自動切換為當地合作計程車服務（UT），<strong>直接輸入英文或貼上韓文地址即可定位上車、免與司機語言溝通</strong>，可直接綁定台灣信用卡扣款。</p>
+        <div class="app-tip">💡 <strong>省錢攻略：</strong>釜山計程車起跳價親民，<strong>3～4 人同行分攤車資</strong>或提戰利品、深夜／下雨時叫車往往更輕鬆划算。</div>
         <div class="action-links">
           <a class="btn-link btn-naver" href="https://play.google.com/store/apps/details?id=com.ubercab" target="_blank" rel="noopener">Android 下載</a>
           <a class="btn-link btn-official" href="https://apps.apple.com/tw/app/uber-%E5%8F%AB%E8%BB%8A%E8%88%87%E6%9B%B4%E5%A4%9A%E6%9C%8D%E5%8B%99/id368677368" target="_blank" rel="noopener">iOS App Store</a>
@@ -1057,7 +1257,7 @@
       </div>
     </section>
 
-    <!-- ==================== 5. Visit Busan Pass 合作景點 ==================== -->
+    <!-- ==================== 6. Visit Busan Pass 合作景點 ==================== -->
     <section id="sec-pass" class="section">
       <div class="alert-box">
         <strong>🎟️ 使用小叮嚀：</strong>Pass 電子版僅供景點入場／換票，<strong>無法直接刷地鐵公車</strong>（搭車請用 T-money 卡）。點選下方「複製韓文」按鈕，可直接貼進 NAVER Map 搜尋最精準！
@@ -1076,7 +1276,7 @@
       <div id="spotList"></div>
     </section>
 
-    <!-- ==================== 6. 釜山一日遊推薦行程 ==================== -->
+    <!-- ==================== 7. 釜山一日遊推薦行程 ==================== -->
     <section id="sec-routes" class="section">
       <div class="alert-box">
         <strong>✨ 自由行路線搭配建議：</strong>我們 4 晚皆連住<strong>海雲台</strong>，建議可選 1～2 天集中使用 <strong>Visit Busan Pass（24H 或 48H）</strong>跑「路線 A＋B」或「路線 C＋D」，其餘天數安排悠閒逛街、咖啡廳與美食！
@@ -1086,10 +1286,10 @@
         <div class="route-badge">推薦度 ★★★★★｜飯店出發免早起・海景放鬆首選</div>
         <h2>🌊 路線 A｜海雲台海岸列車＋青沙浦＋五星汗蒸幕</h2>
         <ul>
-          <li><strong>上午（09:30–12:00）</strong>：從海雲台尾浦站搭乘<strong>海雲台藍線公園海岸列車</strong>（<code>해운대블루라인파크</code>）沿海岸行駛，於<strong>青沙浦站</strong>下車散步拍韓版灌籃高手平交道、紅白燈塔與<strong>青沙浦踏石觀景臺</strong>（<code>청사포다릿돌전망대</code>）。</li>
+          <li><strong>上午（09:30–12:00）</strong>：從海雲台尾浦站搭乘<strong>海雲台藍線公園海岸列車</strong>（<code>해운대블루라인파크</code>）沿海岸行駛，於<strong>青沙浦站</strong>下車散步拍平交道、紅白燈塔與<strong>青沙浦踏石觀景臺</strong>（<code>청사포다릿돌전망대</code>）。</li>
           <li><strong>午餐（12:00–13:30）</strong>：青沙浦海邊品嚐現烤扇貝或海雲台市場豬肉湯飯。</li>
-          <li><strong>下午（14:00–16:30）</strong>：登上韓國第二高樓 <strong>BUSAN X the SKY 展望台</strong>（<code>부산엑스더스카이</code>）俯瞰整片海雲台沙灘（樓下有全球最高星巴克）。</li>
-          <li><strong>傍晚／晚上（17:00–21:00）</strong>：前往新世界百貨內的 <strong>SPA LAND Centum City</strong>（<code>스파랜드센텀시티</code>）或海邊 <strong>Club D Oasis</strong>（<code>클럽디오아시스</code>）享受五星級汗蒸幕與泡湯消除疲勞。</li>
+          <li><strong>下午（14:00–16:30）</strong>：登上 <strong>BUSAN X the SKY 展望台</strong>（<code>부산엑스더스카이</code>）俯瞰海雲台沙灘。</li>
+          <li><strong>傍晚／晚上（17:00–21:00）</strong>：前往新世界百貨內的 <strong>SPA LAND Centum City</strong>（<code>스파랜드센텀시티</code>）或 <strong>Club D Oasis</strong>（<code>클럽디오아시스</code>）享受汗蒸幕與泡湯。</li>
         </ul>
       </div>
 
@@ -1097,10 +1297,10 @@
         <div class="route-badge">推薦度 ★★★★★｜親子＆愛刺激夥伴必玩・海雲台搭車約 25 分</div>
         <h2>🎢 路線 B｜機張樂園刺激＋斜坡滑車＋海東龍宮寺</h2>
         <ul>
-          <li><strong>上午（10:00–13:30）</strong>：前往<strong>釜山樂天世界冒險樂園</strong>（<code>롯데월드어드벤처부산</code>），體驗雲霄飛車、水上設施與歐風城堡拍照。</li>
-          <li><strong>下午（14:00–15:30）</strong>：步行至對面的 <strong>Skyline Luge 釜山斜坡滑車</strong>（<code>스카이라인루지부산</code>），搭吊椅上山後駕重力滑車俯衝並遠眺無敵海景（大人小孩都能輕鬆上手）。</li>
-          <li><strong>傍晚（16:00–17:30）</strong>：順遊韓國唯一建在海邊峭壁上的古剎<strong>海東龍宮寺</strong>（<code>해동용궁사</code>，免費參觀），聽海浪拍打礁石超療癒。</li>
-          <li><strong>晚餐（18:00–20:00）</strong>：可就近逛<strong>東釜山樂天 Outlet</strong>，或至<strong>機張市場</strong>（<code>기장시장</code>）大啖現蒸帝王蟹與長腳蟹。</li>
+          <li><strong>上午（10:00–13:30）</strong>：前往<strong>釜山樂天世界冒險樂園</strong>（<code>롯데월드어드벤처부산</code>）。</li>
+          <li><strong>下午（14:00–15:30）</strong>：體驗 <strong>Skyline Luge 釜山斜坡滑車</strong>（<code>스카이라인루지부산</code>）。</li>
+          <li><strong>傍晚（16:00–17:30）</strong>：順遊<strong>海東龍宮寺</strong>（<code>해동용궁사</code>）。</li>
+          <li><strong>晚餐（18:00–20:00）</strong>：逛<strong>東釜山樂天 Outlet</strong> 或至<strong>機張市場</strong>（<code>기장시장</code>）吃海鮮。</li>
         </ul>
       </div>
 
@@ -1108,10 +1308,10 @@
         <div class="route-badge">推薦度 ★★★★★｜初訪釜山必去・彩色山城＋跨海纜車</div>
         <h2>🚡 路線 C｜松島海上纜車＋甘川洞文化村＋南浦洞夜市</h2>
         <ul>
-          <li><strong>上午（10:00–12:00）</strong>：搭乘<strong>松島海上纜車</strong>（<code>부산 송도해상케이블카</code>）橫越海面至岩南公園，步行前往<strong>松島龍宮雲橋</strong>（<code>송도용궁구름다리</code>）感受海上漫步。</li>
-          <li><strong>午餐（12:30–13:30）</strong>：至<strong>札嘎其市場</strong>（<code>자갈치시장</code>）或南浦洞品嚐海鮮鍋、鮑魚粥。</li>
-          <li><strong>下午（14:00–17:00）</strong>：轉往色彩繽紛的<strong>甘川洞文化村</strong>（<code>감천문화마을</code>），可用 Pass 免費租借韓服，與小王子雕像合影、逛文創小店。</li>
-          <li><strong>晚上（17:30–21:00）</strong>：漫步<strong>南浦洞 BIFF 廣場</strong>吃現煎黑糖堅果糖餅，再登上龍頭山公園<strong>釜山鑽石塔</strong>（<code>부산타워</code>）俯瞰釜山港 360 度夜景。</li>
+          <li><strong>上午（10:00–12:00）</strong>：搭乘<strong>松島海上纜車</strong>（<code>부산 송도해상케이블카</code>）與<strong>松島龍宮雲橋</strong>（<code>송도용궁구름다리</code>）。</li>
+          <li><strong>午餐（12:30–13:30）</strong>：至<strong>札嘎其市場</strong>（<code>자갈치시장</code>）或南浦洞用餐。</li>
+          <li><strong>下午（14:00–17:00）</strong>：逛<strong>甘川洞文化村</strong>（<code>감천문화마을</code>）。</li>
+          <li><strong>晚上（17:30–21:00）</strong>：漫步<strong>南浦洞 BIFF 廣場</strong>並登上<strong>釜山鑽石塔</strong>（<code>부산타워</code>）。</li>
         </ul>
       </div>
 
@@ -1119,9 +1319,9 @@
         <div class="route-badge">推薦度 ★★★★☆｜文青拍照＋室內光影展（雨天備案首選）</div>
         <h2>🎨 路線 D｜影島白淺灘文化村＋ARTE MUSEUM 光影藝術館</h2>
         <ul>
-          <li><strong>上午（10:30–12:30）</strong>：前往被譽為「韓國聖托里尼」的<strong>白淺灘文化村</strong>（<code>흰여울문화마을</code>），沿著懸崖海景步道散步，挑一間面海咖啡廳喝咖啡看海。</li>
-          <li><strong>下午（14:00–16:30）</strong>：前往影島的 <strong>ARTE MUSEUM 釜山</strong>（<code>아르떼뮤지엄 부산</code>），體驗韓國最大規模沉浸式光影與數位瀑布藝術展（全室內冷氣超舒適）。</li>
-          <li><strong>傍晚／晚餐（17:30–20:00）</strong>：可前往影島<strong>太宗台烤貝村</strong>（<code>태종대 조개구이촌</code>）邊看海邊吃炭烤扇貝，或搭車回南浦洞逛光復路時尚街。</li>
+          <li><strong>上午（10:30–12:30）</strong>：走訪<strong>白淺灘文化村</strong>（<code>흰여울문화마을</code>）與臨海咖啡廳。</li>
+          <li><strong>下午（14:00–16:30）</strong>：參觀 <strong>ARTE MUSEUM 釜山</strong>（<code>아르떼뮤지엄 부산</code>）。</li>
+          <li><strong>傍晚／晚餐（17:30–20:00）</strong>：前往<strong>太宗台烤貝村</strong>（<code>태종대 조개구이촌</code>）或回南浦洞逛街。</li>
         </ul>
       </div>
 
@@ -1129,9 +1329,9 @@
         <div class="route-badge">推薦度 ★★★★☆｜質感逛街＋百萬級廣安大橋夜景</div>
         <h2>🌉 路線 E｜海理團路文青街＋Centum 百貨＋廣安里夜景</h2>
         <ul>
-          <li><strong>上午（11:00–13:00）</strong>：散步至海雲台站後方的<strong>海理團路</strong>（<code>해리단길</code>），這裡由舊鐵道宿舍改建，充滿文青咖啡館、選物店與手作甜點。</li>
-          <li><strong>下午（13:30–16:30）</strong>：前往全球最大百貨公司<strong>新世界百貨 Centum City 店</strong>（<code>신세계백화점 센텀시티점</code>）吹冷氣逛街採買。</li>
-          <li><strong>傍晚／晚上（17:30–21:00）</strong>：移動至<strong>廣安里海水浴場</strong>（<code>광안리해수욕장</code>）與複合式商場 <strong>Millac the Market</strong>（<code>밀락더마켓</code>），坐在階梯看台上配炸雞啤酒欣賞<strong>廣安大橋</strong>點燈夜景（也可搭配<strong>鑽石灣遊艇</strong>夜航）。</li>
+          <li><strong>上午（11:00–13:00）</strong>：散步<strong>海理團路</strong>（<code>해리단길</code>）。</li>
+          <li><strong>下午（13:30–16:30）</strong>：逛<strong>新世界百貨 Centum City 店</strong>（<code>신세계백화점 센텀시티점</code>）。</li>
+          <li><strong>傍晚／晚上（17:30–21:00）</strong>：前往<strong>廣安里海水浴場</strong>（<code>광안리해수욕장</code>）與 <strong>Millac the Market</strong>（<code>밀락더마켓</code>）看夜景。</li>
         </ul>
       </div>
 
@@ -1139,10 +1339,10 @@
         <div class="route-badge">推薦度 ★★★★☆｜美妝採購＋韓劇美食＋雨天室內玩樂</div>
         <h2>🛍️ 路線 F｜田浦咖啡街＋西面商圈＋室內闖關樂園</h2>
         <ul>
-          <li><strong>上午（11:00–13:00）</strong>：走訪年輕人最愛的<strong>田浦咖啡街</strong>（<code>전포카페거리</code>），各具特色的韓系烘焙咖啡廳與設計小店超好拍。</li>
-          <li><strong>午餐（13:00–14:30）</strong>：在西面「豬肉湯飯一條街」品嚐道地釜山豬肉湯飯或血腸湯飯。</li>
-          <li><strong>下午（15:00–18:00）</strong>：前往西面三政塔玩 <strong>Running Man 體驗館</strong>（<code>런닝맨 부산</code>）或<strong>雷射槍競技場</strong>，隨後逛<strong>西面地下街</strong>與大型 Olive Young 旗艦店一次買齊美妝伴手禮。</li>
-          <li><strong>晚餐（18:30–21:00）</strong>：西面商圈享用韓式厚切烤五花肉或部隊鍋聚餐。</li>
+          <li><strong>上午（11:00–13:00）</strong>：走訪<strong>田浦咖啡街</strong>（<code>전포카페거리</code>）。</li>
+          <li><strong>午餐（13:00–14:30）</strong>：在西面品嚐豬肉湯飯。</li>
+          <li><strong>下午（15:00–18:00）</strong>：體驗 <strong>Running Man 體驗館</strong>（<code>런닝맨 부산</code>）與逛西面商圈。</li>
+          <li><strong>晚餐（18:30–21:00）</strong>：西面烤肉或部隊鍋聚餐。</li>
         </ul>
       </div>
     </section>
@@ -1170,7 +1370,7 @@
         if (!text) return;
         if (navigator.clipboard && window.isSecureContext) {
           navigator.clipboard.writeText(text)
-            .then(() => showToast("已複製「" + text + "」，可貼上 NAVER Map 搜尋！"))
+            .then(() => showToast("已複製「" + text + "」"))
             .catch(() => fallbackCopy(text));
         } else {
           fallbackCopy(text);
@@ -1187,23 +1387,20 @@
         ta.select();
         try {
           document.execCommand("copy");
-          showToast("已複製「" + text + "」！");
+          showToast("已複製「" + text + "」");
         } catch (err) {
-          showToast("請長按選取韓文複製");
+          showToast("請長按選取文字複製");
         }
         document.body.removeChild(ta);
       }
 
-      // 全域監聽「複製韓文」按鈕（含動態生成的景點卡片）
       document.addEventListener("click", function (e) {
         const copyBtn = e.target.closest(".copy-btn");
         if (copyBtn) {
-          const val = copyBtn.getAttribute("data-copy");
-          copyText(val);
+          copyText(copyBtn.getAttribute("data-copy"));
         }
       });
 
-      // 1. 分頁切換
       const tabBtns = document.querySelectorAll("#navTabs .tab-btn");
       const sections = document.querySelectorAll(".container .section");
 
@@ -1222,7 +1419,6 @@
         });
       });
 
-      // 2. 打包清單進度與保存
       const checkboxes = document.querySelectorAll('#sec-pack input[type="checkbox"]');
       const progressFill = document.getElementById("progressFill");
       const progressText = document.getElementById("progressText");
@@ -1298,35 +1494,34 @@
 
       loadChecklist();
 
-      // 3. Visit Busan Pass 景點列表與篩選
       const spots = [
         { name: "BUSAN X the SKY 展望台", kr: "부산엑스더스카이", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "海雲台", filterTag: "海雲台", hours: "10:00–21:00（最後入場 20:30）", note: "韓國第二高摩天大樓海景展望台" },
         { name: "SPA LAND Centum City", kr: "스파랜드센텀시티", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "海雲台", filterTag: "海雲台", hours: "09:00–22:00（最後入場 21:00）", note: "新世界百貨內五星級豪華汗蒸幕" },
-        { name: "Club D Oasis Spa", kr: "클럽디오아시스", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "海雲台", filterTag: "海雲台", hours: "Spa 10:00–21:30；戶外泳池 12:00–17:00（部分週二清潔日）", note: "海景戶外 Spa 與汗蒸幕 4 小時（不含水上樂園）" },
-        { name: "鑽石灣遊艇（Diamond Bay Yacht）", kr: "다이아몬드베이", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "龍湖灣／廣安里", filterTag: "海雲台", hours: "依固定航次開船（日間 11:00–16:30、夜景 18:30–21:30）", note: "廣安大橋日景／夜景遊艇體驗（建議提前預約）" },
-        { name: "Hotel Aqua Palace Spa & Sauna", kr: "호텔아쿠아펠리스", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "廣安里", filterTag: "海雲台", hours: "依現場／官網當期公告為準", note: "面海景觀溫泉與三溫暖" },
-        { name: "釜山樂天世界冒險樂園", kr: "롯데월드어드벤처부산", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "機張區", filterTag: "機張", hours: "約 10:00–19:00 或 21:00（依當日營運公告）", note: "釜山最大戶外主題樂園（鄰近海東龍宮寺）" },
-        { name: "Skyline Luge 釜山斜坡滑車", kr: "스카이라인루지부산", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "機張區", filterTag: "機張", hours: "約 10:00–18:00 或 18:30（閉館前 30–45 分鐘停售）", note: "俯瞰海景重力滑車（滑車 2 回或低空滑索擇一）" },
-        { name: "釜山城市觀光巴士（City Tour）", kr: "부산시티투어버스", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "全市路線", filterTag: "南浦", hours: "依各路線班表與季節營運時間為準", note: "紅線／綠線／藍線循環觀光巴士" },
-        { name: "衝浪體驗（Surf Holic）", kr: "서프홀릭", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "松亭／多大浦", filterTag: "海雲台", hours: "依各分店與季節營業時間為準", note: "衝浪板租借或基礎體驗（依官網公告為準）" },
-        { name: "大榮跆拳道（Daeyoung Taekwondo）", kr: "대영태권도", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "釜山市區", filterTag: "西面", hours: "依體驗課程預約時段為準", note: "韓式跆拳道文化體驗課程" },
-        { name: "海雲台藍線公園海岸列車", kr: "해운대블루라인파크", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "海雲台", filterTag: "海雲台", hours: "5–6 月旺季約 09:00–19:30 或 20:30（依官網班次）", note: "尾浦 ↔ 松亭全站券（不含天空膠囊列車）" },
-        { name: "Museum 1", kr: "뮤지엄원", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "海雲台", filterTag: "海雲台", hours: "平日 10:00–19:00；週末假日 10:00–20:00", note: "大型 LED 沉浸式當代藝術美術館" },
-        { name: "Brick Campus 釜山", kr: "브릭캠퍼스 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "機張區", filterTag: "機張", hours: "依現場／官網當期公告為準", note: "樂高積木藝術主題展館" },
-        { name: "九頭山竹林（Ahopsan Forest）", kr: "아홉산숲", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "機張區", filterTag: "機張", hours: "依現場／官網當期公告為準", note: "多部韓劇取景地，清幽竹林步道" },
-        { name: "國立釜山科學館", kr: "국립부산과학관", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "機張區", filterTag: "機張", hours: "依現場／官網當期公告為準", note: "互動式科學展覽館" },
-        { name: "Running Man 體驗館 釜山店", kr: "런닝맨 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "西面商圈", filterTag: "西面", hours: "每日 11:00–20:00（最後入場 19:00）", note: "闖關集點室內互動樂園（位於三政塔）" },
-        { name: "雷射槍競技場（Laser Arena）", kr: "레이저아레나 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "西面／松島", filterTag: "西面", hours: "依各分店公告為準", note: "室內雷射對戰遊戲（西面三政塔等分館）" },
-        { name: "DIAegg 密室逃脫", kr: "다이아에그 서면", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "西面商圈", filterTag: "西面", hours: "依場次預約與分店公告為準", note: "實境解謎密室體驗" },
-        { name: "Flipbook Studio", kr: "플립북스튜디오 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "西面／甘川", filterTag: "西面", hours: "依各分店公告為準", note: "手翻書動態紀念冊拍攝體驗" },
-        { name: "松島海上纜車（Busan Air Cruise）", kr: "부산 송도해상케이블카", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "松島", filterTag: "南浦", hours: "5–6 月約 09:00–21:00（閉館前 30 分鐘停售）", note: "跨海高空纜車往返（可現場加價升等水晶車廂）" },
-        { name: "松島龍宮雲橋", kr: "송도용궁구름다리", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "松島", filterTag: "南浦", hours: "依季節與天候公告為準", note: "連接岩南公園與東島的海上懸索天空步道" },
-        { name: "釜山鑽石塔（Busan Tower）", kr: "부산타워", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "南浦洞", filterTag: "南浦", hours: "每日 10:00–22:00（最後入場 21:30）", note: "龍頭山公園地標觀景塔，俯瞰釜山港景" },
-        { name: "釜山電影體驗博物館", kr: "부산영화체험박물관", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "南浦洞", filterTag: "南浦", hours: "依館方公告為準", note: "電影特效、配音與歷史互動展館" },
-        { name: "ARTE MUSEUM 釜山", kr: "아르떼뮤지엄 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "影島", filterTag: "南浦", hours: "每日 10:00–20:00（最後入場 19:00）", note: "韓國最大規模沉浸式光影藝術展館" },
-        { name: "國立海洋博物館", kr: "국립해양박물관", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "影島", filterTag: "南浦", hours: "依館方與 4D 劇場場次公告為準", note: "海洋生態與船舶文化展館（含指定 4D 劇場體驗）" },
-        { name: "甘川洞文化村／韓服租借", kr: "감천문화마을", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "甘川洞", filterTag: "南浦", hours: "依各合作韓服店家營業時間為準", note: "甘川浪漫韓服、哲秀與英熙、Ibgogage 等合作店" },
-        { name: "洛東江生態探訪船", kr: "낙동강생태탐방선", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "沙下區", filterTag: "南浦", hours: "依航班時段與天候公告為準", note: "洛東江河口濕地生態遊船" }
+        { name: "Club D Oasis Spa", kr: "클럽디오아시스", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "海雲台", filterTag: "海雲台", hours: "Spa 10:00–21:30；戶外泳池 12:00–17:00", note: "海景戶外 Spa 與汗蒸幕 4 小時" },
+        { name: "鑽石灣遊艇（Diamond Bay Yacht）", kr: "다이아몬드베이", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "龍湖灣／廣安里", filterTag: "海雲台", hours: "依固定航次開船", note: "廣安大橋日景／夜景遊艇體驗" },
+        { name: "Hotel Aqua Palace Spa & Sauna", kr: "호텔아쿠아펠리스", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "廣安里", filterTag: "海雲台", hours: "依官網公告為準", note: "面海景觀溫泉與三溫暖" },
+        { name: "釜山樂天世界冒險樂園", kr: "롯데월드어드벤처부산", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "機張區", filterTag: "機張", hours: "依當日營運公告", note: "釜山最大戶外主題樂園" },
+        { name: "Skyline Luge 釜山斜坡滑車", kr: "스카이라인루지부산", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "機張區", filterTag: "機張", hours: "依當日營運公告", note: "俯瞰海景重力滑車" },
+        { name: "釜山城市觀光巴士（City Tour）", kr: "부산시티투어버스", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "全市路線", filterTag: "南浦", hours: "依各路線班表", note: "循環觀光巴士" },
+        { name: "衝浪體驗（Surf Holic）", kr: "서프홀릭", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "松亭／多大浦", filterTag: "海雲台", hours: "依各分店公告", note: "衝浪板租借或基礎體驗" },
+        { name: "大榮跆拳道（Daeyoung Taekwondo）", kr: "대영태권도", group: "group-a", groupLabel: "🟣 紫色 Group A", area: "釜山市區", filterTag: "西面", hours: "依預約時段", note: "韓式跆拳道文化體驗" },
+        { name: "海雲台藍線公園海岸列車", kr: "해운대블루라인파크", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "海雲台", filterTag: "海雲台", hours: "依官網班次", note: "尾浦 ↔ 松亭全站券" },
+        { name: "Museum 1", kr: "뮤지엄원", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "海雲台", filterTag: "海雲台", hours: "平日 10:00–19:00；週末 10:00–20:00", note: "大型 LED 沉浸式美術館" },
+        { name: "Brick Campus 釜山", kr: "브릭캠퍼스 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "機張區", filterTag: "機張", hours: "依官網公告", note: "樂高積木藝術展館" },
+        { name: "九頭山竹林（Ahopsan Forest）", kr: "아홉산숲", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "機張區", filterTag: "機張", hours: "依官網公告", note: "清幽竹林步道" },
+        { name: "國立釜山科學館", kr: "국립부산과학관", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "機張區", filterTag: "機張", hours: "依官網公告", note: "互動式科學展覽館" },
+        { name: "Running Man 體驗館 釜山店", kr: "런닝맨 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "西面商圈", filterTag: "西面", hours: "每日 11:00–20:00", note: "闖關集點室內互動樂園" },
+        { name: "雷射槍競技場（Laser Arena）", kr: "레이저아레나 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "西面／松島", filterTag: "西面", hours: "依各分店公告", note: "室內雷射對戰遊戲" },
+        { name: "DIAegg 密室逃脫", kr: "다이아에그 서면", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "西面商圈", filterTag: "西面", hours: "依場次預約", note: "實境解謎密室體驗" },
+        { name: "Flipbook Studio", kr: "플립북스튜디오 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "西面／甘川", filterTag: "西面", hours: "依各分店公告", note: "手翻書動態紀念冊拍攝" },
+        { name: "松島海上纜車（Busan Air Cruise）", kr: "부산 송도해상케이블카", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "松島", filterTag: "南浦", hours: "依官網班次", note: "跨海高空纜車往返" },
+        { name: "松島龍宮雲橋", kr: "송도용궁구름다리", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "松島", filterTag: "南浦", hours: "依季節與天候", note: "海上懸索天空步道" },
+        { name: "釜山鑽石塔（Busan Tower）", kr: "부산타워", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "南浦洞", filterTag: "南浦", hours: "每日 10:00–22:00", note: "龍頭山公園地標觀景塔" },
+        { name: "釜山電影體驗博物館", kr: "부산영화체험박물관", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "南浦洞", filterTag: "南浦", hours: "依館方公告", note: "電影特效與互動展館" },
+        { name: "ARTE MUSEUM 釜山", kr: "아르떼뮤지엄 부산", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "影島", filterTag: "南浦", hours: "每日 10:00–20:00", note: "沉浸式光影藝術展館" },
+        { name: "國立海洋博物館", kr: "국립해양박물관", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "影島", filterTag: "南浦", hours: "依館方公告", note: "海洋生態與船舶文化展館" },
+        { name: "甘川洞文化村／韓服租借", kr: "감천문화마을", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "甘川洞", filterTag: "南浦", hours: "依各合作店家公告", note: "甘川浪漫韓服等合作店" },
+        { name: "洛東江生態探訪船", kr: "낙동강생태탐방선", group: "group-b", groupLabel: "🔵 藍色 Group B", area: "沙下區", filterTag: "南浦", hours: "依航班時段", note: "洛東江河口濕地生態遊船" }
       ];
 
       const spotListEl = document.getElementById("spotList");
